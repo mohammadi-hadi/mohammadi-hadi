@@ -79,7 +79,7 @@ Each evaluation library takes one way evaluation goes wrong — a judge with a p
 
 ### Evaluation
 
-- [EvalMORAAL](https://github.com/mohammadi-hadi/EvalMORAAL) — 20 LLMs benchmarked against the World Values Survey (64 countries) and PEW, with LLM-as-judge peer review of each model's moral reasoning.
+- [EvalMORAAL](https://github.com/mohammadi-hadi/EvalMORAAL) — 20 LLMs benchmarked against the World Values Survey (55 countries) and PEW (39 countries), with LLM-as-judge peer review of each model's moral reasoning.
 - [trajectory-judge](https://github.com/mohammadi-hadi/trajectory-judge) — five LLM judges on a tool-using environment with injected faults: on the 175 faults that leave the final answer correct, a step-rubric judge catches 0.766 with no false alarms, while an outcome-only judge catches 0.451 and flags 0.330 of clean runs.
 - [judgekit](https://github.com/mohammadi-hadi/judgekit) — bias probes for LLM judges, each with a bootstrap confidence interval: position, verbosity, self-preference and calibration, where qwen2.5:14b picks whichever answer is shown first 77% of the time.
 - [judgepanel](https://github.com/mohammadi-hadi/judgepanel) — Dawid–Skene EM over a judge panel's disagreement pattern alone: on 400 agent trajectories it exposes a flag-everything judge exactly (estimated specificity 0.000) without a single gold label.
