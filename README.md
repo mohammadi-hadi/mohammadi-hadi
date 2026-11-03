@@ -75,7 +75,7 @@ First author on all thirteen papers above (joint first on GeBNLP); sole author o
 
 ## Open source
 
-Each evaluation library takes one way evaluation goes wrong — a judge with a position bias, a label set nobody checked, a leaderboard read past its own confidence intervals, an experiment called too early — and turns it into a number with an interval around it. [evalstack](https://github.com/mohammadi-hadi/evalstack) maps all eleven, including raterkit, retainkit, calikit, abeval, arenakit and judgewatch: what each measures, what it found and the two chains that run end to end. Ten install from PyPI, and each has a Zenodo DOI.
+Each evaluation library takes one way evaluation goes wrong — a judge with a position bias, a label set nobody checked, a leaderboard read past its own confidence intervals, an experiment called too early — and turns it into a number with an interval around it. [evalstack](https://github.com/mohammadi-hadi/evalstack) maps all eleven, including raterkit, retainkit, calikit, abeval and arenakit: what each measures, what it found and the two chains that run end to end. All eleven install from PyPI, and each has a Zenodo DOI.
 
 ### Evaluation
 
