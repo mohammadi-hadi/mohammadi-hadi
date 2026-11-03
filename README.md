@@ -43,7 +43,7 @@ The thesis asks why a language model gives the answer it does, and whether that 
 
 | Paper | Venue | Links |
 |---|---|---|
-| Chain-of-Thought Faithfulness Under GRPO and DPO Fine-Tuning | INLG 2026, long paper | [INLG](https://2026.inlgmeeting.org/accepted-papers.html) · [preprint](https://arxiv.org/abs/2512.22631) · [code](https://github.com/mohammadi-hadi/grpo_dpo_comparison) · [adapters](https://huggingface.co/hadimh93/qwen2.5-gsm8k-grpo-dpo-adapters) |
+| Reasoning–Answer Entailment Under GRPO and DPO Fine-Tuning | INLG 2026, long paper, pp. 718–730 | [INLG](https://2026.inlgmeeting.org/static/proceedings/long/watermarked_pdfs/40.pdf) · [arXiv (earlier version)](https://arxiv.org/abs/2512.22631) · [code](https://github.com/mohammadi-hadi/grpo_dpo_comparison) · [adapters](https://huggingface.co/hadimh93/qwen2.5-gsm8k-grpo-dpo-adapters) |
 | trajectory-judge: What Outcome-Only LLM Judges Miss on Agent Trajectories | *Who Verifies the Agents?* @ NeurIPS 2026 | [arXiv](https://arxiv.org/abs/2609.00038) · [code](https://github.com/mohammadi-hadi/trajectory-judge) |
 | Judging Without Gold: Gold-Free Estimation of LLM-Judge Accuracy and Its Failure Modes | working paper, 2026 | [code](https://github.com/mohammadi-hadi/judgepanel) |
 | Reliability-Aware Sexism Detection: Combining DPO with Annotator Agreement and Token-Level Confidence Scoring | preprint, under review at EACL 2027 | [arXiv](https://arxiv.org/abs/2608.12330) · [code](https://github.com/mohammadi-hadi/RA-DPO) |
